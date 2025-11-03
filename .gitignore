@@ -1,0 +1,12 @@
+# Build/output & OpenCV binaries
+opencv/build/
+build/
+bin/
+out/
+**/*.dll
+**/*.pdb
+
+# IDE/project junk
+.vscode/
+.idea/
+.DS_Store
